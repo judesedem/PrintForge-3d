@@ -15,3 +15,7 @@ nodemodules/
 node_modules
 
 .fake
+# Local secrets
+Frontend/Gareth
+.env.*
+!.env.example
